@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Schoolbell&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+.hero {
+    background: #043E51;
+    height: 999px;
+    margin-bottom: 350px;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.hero-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.hero-link:hover{
+    border: 1px solid #145E76;
+    border-radius: 20px;
+    background: #145E76;
+    border-width: 4px;
+}
+.hero-link {
+    color: #A1B5BB;
+    font-family: "Inter";
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.hero-button:hover{
+    width: 140px;
+    height: 58px;
+    background: #145E76;
+    color: #ffffff;
+    border-radius: 30px;
+    border: none;
+}
+.hero-button {
+    width: 140px;
+    height: 58px;
+    background: #043E51;
+    color: #ffffff;
+    border-radius: 30px;
+    border: none;
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+}
+
+/* --------------------------------header------------------------ */
+.header-name {
+    background: #094556;
+    width: 195px;
+    height: 55px;
+    border-radius: 30px;
+    border: none;
+    color: #ffffff;
+    font-family: "Schoolbell";
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 30px;
+}
+
+.header-title {
+    font-family: "Inter";
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 80px;
+    letter-spacing: 0%;
+    color: #ffffff;
+    width: 537px;
+}
+
+.header-text {
+    font-family: "Inter";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #849499;
+    width: 510px;
+    margin-bottom: 40px;
+}
+.header-link:hover{
+    background: #FFA63A;
+    border-radius: 25px;
+    border: 1px solid #FFA63A;
+    border-width: 10px;
+    color: #ffffff;
+}
+.header-link {
+    font-family: "Inter";
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28.8px;
+    letter-spacing: 0%;
+    color: #B6CDD4;
+    margin-right: 40px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ---------------------------statistic-------------------------------- */
+.statistic {
+    text-align: center;
+    margin-top: 60px;
+    width: 1000px;
+    height: 320px;
+    background: #ffffff;
+    box-shadow: 1px 2px 4px #e4e1e1;
+    margin-left: 100px;
+    border-radius: 35px;
+}
+
+.statistic-title {
+    color: #265A6A;
+    padding-top: 40px;
+    font-family: "Inter";
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 22.4px;
+    letter-spacing: 0%;
+    margin-bottom: 90px;
+}
+.statistic-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.counter{
+    font-family: "Inter";
+font-weight: 600;
+font-size: 48px;
+line-height: 22.4px;
+letter-spacing: 0%;
+color: #08546C;
+margin-bottom: 25px;
+}
+.statistic-list-text{
+    font-family: "Inter";
+font-weight: 400;
+font-size: 18px;
+line-height: 22.4px;
+letter-spacing: 0%;
+color: #08546C;
+}
+/* -----------------------------------services------------------------ */
+.services{
+    margin-bottom: 150px;
+}
+.services-container{
+    text-align: center;
+}
+.services-link{
+    font-family: "Schoolbell";
+font-weight: 400;
+font-size: 24px;
+line-height: 22.4px;
+letter-spacing: 0%;
+text-decoration: underline;
+text-decoration-style: solid;
+text-decoration-thickness: 0%;
+color: #265A6A;
+}
+.services-title{
+    margin-top: 70px;
+    margin-bottom: 70px;
+    font-family: "Inter";
+font-weight: 600;
+font-size: 45px;
+line-height: 60px;
+letter-spacing: 0%;
+width: 510px;
+color: #08546C;
+margin-left: 350px;
+}
+.services-list{
+    display: flex;
+    justify-content: space-between;
+}
+.services-item:hover{
+    background: #0b7899;
+    transform: translateY(-10px);
+}
+.services-item{
+    width: 270px;
+    height: 259px;
+    text-align: left;
+    box-shadow: 3px 1px 5px #cac9c9;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    padding: 5px;
+}
+.services-list-img{
+    margin-bottom: 30px;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+.services-list-title{
+    font-family: "Inter";
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #0F1221;
+margin-bottom: 15px;
+margin-left: 20px;
+}
+.services-list-text:hover{
+    color: #ffffff;
+}
+.services-list-text{
+    font-family: "Inter";
+font-weight: 400;
+font-size: 16px;
+line-height: 25.6px;
+letter-spacing: 0%;
+color: #696969;
+margin-left: 20px;
+}
+/* --------------------portfolio----------------------- */
+.portfolio{
+    margin-bottom: 150px;
+}
+.portfolio-title{
+    text-align: center;
+    font-family: "Inter";
+font-weight: 600;
+font-size: 45px;
+line-height: 56.25px;
+letter-spacing: 0%;
+color: #08546C;
+margin-bottom: 40px;
+}
+.portfolio-text{
+    width: 570px;
+    text-align: center;
+    font-family: "Inter";
+font-weight: 400;
+font-size: 18px;
+line-height: 28.8px;
+letter-spacing: 0%;
+color: #757575;
+margin-bottom: 70px;
+margin-left: 300px;
+}
+.portfolio-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 90px;
+}
+.portfolio-item{
+    width: 515px;
+    height: 588px;
+}
+.portfolio-img{
+    margin-bottom: 40px;
+}
+.portfolio-list-title{
+    font-family: "Inter";
+font-weight: 600;
+font-size: 30px;
+line-height: 28.8px;
+letter-spacing: 0%;
+color: #08546C;
+margin-bottom: 20px;
+}
+.portfolio-list-text{
+    font-family: "Inter";
+font-weight: 400;
+font-size: 16px;
+line-height: 25.6px;
+letter-spacing: 0%;
+color: #757575;
+margin-bottom: 30px;
+width: 426px;
+}
+.portfolio-link:hover{
+    color: #FFA800;
+}
+.portfolio-link{
+    font-family: "Inter";
+font-weight: 500;
+font-size: 18px;
+line-height: 25.6px;
+letter-spacing: 0%;
+color: #08546C;
+}
+/* ----------------------section----------------------------- */
+.section{
+    background: #08546C;
+}
+.section-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.box-img{
+    margin-bottom: 30px;
+}
+.box-text{
+    font-family: "Inter";
+font-weight: 500;
+font-size: 16px;
+line-height: 25.6px;
+letter-spacing: 0%;
+color: #ffffff;
+margin-bottom: 30px;
+}
+.box-text-two{
+    color: #AABFC6;
+    font-family: "Inter";
+font-weight: 400;
+font-size: 16px;
+line-height: 25.6px;
+letter-spacing: 0%;
+}
+/* ---------------------------footer------------------ */
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-list{
+      display: flex;
+      justify-content: space-evenly;
+      gap: 200px;
+}
+.footer-item{
+    flex-direction: column;
+    display: flex;
+    line-height: 30px;
+
+}
+.footer-img{
+  margin-bottom: 20px;
+
+}
+.footer-text{
+    width: 340px;
+font-family: "Inter";
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 0%;
+color:#757575;
+margin-bottom: 50px;
+}
+.footer-link:hover{
+    border: 1px solid #08546C;
+    border-radius: 20px;
+    color: #ffffff;
+    background: #08546C;
+}
+.footer-link{
+    font-family: "Inter";
+font-weight: 400;
+font-size: 18px;
+line-height: 35px;
+letter-spacing: 0%;
+color: #787878;
+}
+.footer-span{
+    font-family: "Inter";
+font-weight: 500;
+font-size: 24px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #08546C;
+margin-bottom: 15px;
+}
+.footer-adress:hover{
+    color: #ffffff;
+    border: 1px solid #08546C;
+    border-radius: 20px;
+    background: #08546C;
+}
+.footer-adress{
+    font-family: "Inter";
+font-weight: 400;
+font-size: 18px;
+line-height: 35px;
+letter-spacing: 0%;
+color: #787878;
+}
+.footer-icon{
+    display: flex;
+    gap: 20px;
+}
+.fab:hover{
+    color: #FFA800;
+}
+.fab{
+    color: #757575;
+    font-size: 30px;
+}
